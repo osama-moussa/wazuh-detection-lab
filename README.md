@@ -97,7 +97,7 @@ Full Incident Response & Analysis Report:
 
 ## Author
 
-[Your Name]
+Osama Moussa
 
 ---
 
